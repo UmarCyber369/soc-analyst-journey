@@ -30,5 +30,5 @@ N/A - False Positive.
 - No esclation to L2 was required.
   
 ## Screeshots
-![SIEM Alert](screenshot/siem.png)
+![SIEM Alert](screenshot/siem_alert.png)
 ![VirusTotal IP Check](screenshot/virustotal_ip.png)
